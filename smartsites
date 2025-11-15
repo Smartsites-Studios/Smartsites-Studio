@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>SmartSites Studio — Affordable Small Business Websites</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#f7f6f3; --card:#fff; --accent:#0f1724; --muted:#6b7280; --primary:#111827;
+--accent2:#0ea5a4;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;margin:0;background:var(--bg);color:var(--primary);-webkit-font-smoothing:antialiased}
+header{background:linear-gradient(180deg, rgba(255,255,255,0.9), transparent);padding:28px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{height:44px;width:auto;border-radius:6px}
+.brand{font-weight:700;font-size:18px;letter-spacing:-0.2px}
+main{max-width:1100px;margin:28px auto;padding:0 20px}
+.hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center}
+.hero h1{font-size:32px;margin:0 0 12px}
+.hero p{margin:0 0 18px;color:var(--muted);line-height:1.5}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.btn{background:var(--accent2);color:white;padding:12px 16px;border-radius:8px;text-decoration:none;font-weight:600}
+.btn--alt{background:transparent;border:1px solid #e6e6e6;color:var(--primary)}
+.card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(12,20,30,0.04)}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.feature{padding:14px;border-radius:10px;background:linear-gradient(180deg,#fff,#fcfcfc);text-align:center}
+.pricing{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.price{flex:1;min-width:220px;padding:16px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfbfb)}
+.price h3{margin:0 0 6px}
+.portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.portfolio img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+form{display:grid;gap:10px}
+input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6;background:white}
+footer{max-width:1100px;margin:36px auto 80px;padding:0 20px;color:var(--muted);font-size:14px}
+@media(max-width:940px){.hero{grid-template-columns:1fr;}.portfolio{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.portfolio{grid-template-columns:1fr}.features{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">
+<!-- replace src with your logo path (e.g., assets/logo.png) -->
+<img src="assets/logo.png" alt="SmartSites Studio logo" />
+<div>
+<div class="brand">SmartSites Studio</div>
+<div style="font-size:12px;color:var(--muted)">Websites for small businesses — fast & affordable</div>
+</div>
+</div>
+
+<nav style="display:flex;gap:12px;align-items:center">
+<a class="btn--alt" href="#pricing">Pricing</a>
+<a class="btn" href="#contact">Get a site</a>
+</nav>
+</header>
+
+<main>
+<section class="hero">
+<div>
+<h1>Custom small-business websites — without the monthly headache</h1>
+<p>I design and build clean, mobile-friendly websites for local businesses using reliable platforms (Google Sites, static HTML, or simple CMS). No big retainers — quick turnaround and prices small businesses can actually afford.</p>
+
+<div class="card">
+<div style="display:flex;justify-content:space-between;align-items:center">
+<div>
+<strong>Quick highlights</strong>
+<div style="color:var(--muted);font-size:14px">Fast delivery • No recurring hosting fees (Google Sites option) • Fully mobile responsive</div>
+</div>
+<div style="text-align:right">
+<div style="font-weight:700;font-size:20px">$80 → $350+</div>
+<div style="color:var(--muted);font-size:12px">Options for every budget</div>
+</div>
+</div>
+
+<div class="features" style="margin-top:14px">
+<div class="feature">
+<strong>3-page sites</strong><div style="color:var(--muted);font-size:13px">Home • About • Contact — $80</div>
+</div>
+<div class="feature">
+<strong>Standard biz sites</strong><div style="color:var(--muted);font-size:13px">Up to 5 pages — $100</div>
+</div>
+<div class="feature">
+<strong>Custom builds</strong><div style="color:var(--muted);font-size:13px">$150–$350+ depending on needs</div>
+</div>
+</div>
+
+<div style="margin-top:14px;display:flex;gap:10px">
+<a class="btn" href="#contact">Request a quote</a>
+<a class="btn--alt" href="#portfolio">See examples</a>
+</div>
+</div>
+</div>
+
+<aside class="card">
+<h3 style="margin-top:0">Why choose me</h3>
+<ul style="margin:10px 0 0;padding-left:18px;color:var(--muted);line-height:1.5">
+<li>No recurring hosting fees (Google Sites option available)</li>
+<li>Fast, clean builds — I get it done</li>
+<li>Design to match your brand & business goals</li>
+<li>Affordable prices for local businesses</li>
+</ul>
+
+<div style="margin-top:16px">
+<strong>Ready to start?</strong>
+<p style="margin:6px 0;color:var(--muted);font-size:14px">Email me or fill the quick form below and I'll reply with a free estimate and examples.</p>
+<a class="btn" href="#contact">Contact me</a>
+</div>
+</aside>
+</section>
+
+<section id="portfolio" style="margin-top:28px">
+<h2 style="margin:0 0 12px">Portfolio & mockups</h2>
+<p style="color:var(--muted);margin:0 0 12px">Examples of recent builds and mockups. (Replace the images below with real screenshots.)</p>
+<div class="portfolio">
+<img src="assets/portfolio1.jpg" alt="Website screenshot 1">
+<img src="assets/portfolio2.jpg" alt="Website screenshot 2">
+<img src="assets/portfolio3.jpg" alt="Website screenshot 3">
+</div>
+</section>
+
+<section id="pricing" style="margin-top:28px">
+<h2 style="margin:0 0 12px">Simple pricing</h2>
+<div class="pricing">
+<div class="price">
+<h3>Starter — $80</h3>
+<div style="color:var(--muted);font-size:14px">3 pages (Home / About / Contact) • Mobile-ready • Basic contact form</div>
+</div>
+<div class="price">
+<h3>Business — $100</h3>
+<div style="color:var(--muted);font-size:14px">Up to 5 pages • Photo gallery • Google Maps • Social links</div>
+</div>
+<div class="price">
+<h3>Custom — $150–$350+</h3>
+<div style="color:var(--muted);font-size:14px">Custom features, e.g., booking, menus, product pages, integrations</div>
+</div>
+</div>
+<p style="color:var(--muted);font-size:13px;margin-top:10px">Prices depend on content, design complexity, and features. I can work with your Google Drive images and text to keep costs down.</p>
+</section>
+
+<section id="contact" style="margin-top:28px;display:grid;grid-template-columns:1fr 360px;gap:18px;align-items:start">
+<div class="card">
+<h2 style="margin-top:0">Get a free estimate</h2>
+<p style="color:var(--muted)">Tell me a bit about your business and what you need. I'll reply with examples, a timeline, and a price.</p>
+
+<!-- Simple contact form (mailto fallback) -->
+<form onsubmit="event.preventDefault(); sendEmail()">
+<input id="name" placeholder="Your name or business name" required>
+<input id="email" placeholder="Your email" type="email" required>
+<input id="siteFor" placeholder="Type of website (e.g., dental clinic, barber)" required>
+<textarea id="message" rows="4" placeholder="A short message / must-haves"></textarea>
+<div style="display:flex;gap:8px">
+<button class="btn" type="submit">Send request</button>
+<a class="btn--alt" href="mailto:you@youremail.com?subject=Website%20Request" style="display:inline-flex;align-items:center;padding:10px;border-radius:8px">Email me</a>
+</div>
+<div id="sent" style="color:green;display:none;margin-top:8px">Message prepared — your email client will open. If it doesn't, copy this email: <strong>you@youremail.com</strong></div>
+</form>
+</div>
+
+<aside class="card">
+<h3 style="margin-top:0">Contact info</h3>
+<p style="margin:6px 0;color:var(--muted)">Email: <strong>you@youremail.com</strong></p>
+<p style="margin:6px 0;color:var(--muted)">Typical turnaround: 2–7 days depending on scope</p>
+<p style="margin:6px 0;color:var(--muted)">I accept content you provide or I can write basic copy for an extra fee.</p>
+</aside>
+</section>
+
+</main>
+
+<footer>
+<div style="max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+<div>© SmartSites Studio — Websites for small businesses. Replace this footer with your info.</div>
+<div style="color:var(--muted)">Built with care • Fast edits • Fair prices</div>
+</div>
+</footer>
+
+<script>
+function sendEmail(){
+const name = document.getElementById('name').value.trim();
+const email = document.getElementById('email').value.trim();
+const siteFor = document.getElementById('siteFor').value.trim();
+const message = document.getElementById('message').value.trim();
+const to = 'you@youremail.com'; // <- REPLACE with your email
+const subject = encodeURIComponent('Website request: ' + (siteFor || 'General'));
+const body = encodeURIComponent(
+'Name/Business: ' + name + '\\n' +
+'Email: ' + email + '\\n' +
+'Site for: ' + siteFor + '\\n\\n' +
+'Message:\\n' + message
+);
+const mailto = `mailto:${to}?subject=${subject}&body=${body}`;
+// open user's email client
+window.location.href = mailto;
+document.getElementById('sent').style.display = 'block';
+}
+</script>
+
+</body>
+</html>
